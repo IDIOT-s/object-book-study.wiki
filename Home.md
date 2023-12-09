@@ -1,4 +1,6 @@
-Welcome to the object-book-study wiki!
+# 오브젝트 책 스터디
+- 조영호
+- 위키북스, 2019
 
 
 - [[스터디 진행 방식]]
